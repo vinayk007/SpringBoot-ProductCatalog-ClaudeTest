@@ -174,6 +174,7 @@ The OpenAPI specification file (JSON format) can be used to:
 - **OpenAPI YAML**: `GET /api-docs.yaml`
 
 ### Using OpenAPI Specification with Third-Party Tools
+<img width="1876" height="1025" alt="image" src="https://github.com/user-attachments/assets/4eb3014d-9841-40e6-997c-6f852d7d589c" />
 
 #### Postman
 1. Open Postman
